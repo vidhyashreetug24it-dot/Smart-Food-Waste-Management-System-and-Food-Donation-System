@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: fooddonation
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fooddonation
+    username: root
+    password: "root@2"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
